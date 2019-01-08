@@ -1,4 +1,5 @@
-'''python import os
+```python 
+import os
 
 import glob
 
@@ -64,4 +65,4 @@ def read_temp():
 
    time.sleep(1)
 
-https://matthewmoisen.com/blog/how-to-use-the-ds18b20-temperature-sensor-with-raspberry-pi/ ''''
+https://matthewmoisen.com/blog/how-to-use-the-ds18b20-temperature-sensor-with-raspberry-pi/ ```
