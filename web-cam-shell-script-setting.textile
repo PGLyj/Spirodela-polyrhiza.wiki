@@ -1,3 +1,4 @@
+```sh
 #!/bin/bash
 
 DATE = $(date +"%Y-%m-%d_%H%M")
@@ -5,3 +6,4 @@ DATE = $(date +"%Y-%m-%d_%H%M")
 fswebcam -p YUYV -d /dev/video -r 640x480 --no-banner /home/pi/scope/$DATE.jpg
 
 #raspberry pi power가 약해서 -p YUYV 설정을 해줘야만 오류가 안남
+```
